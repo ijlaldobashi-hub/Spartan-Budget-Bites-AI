@@ -159,6 +159,12 @@ The system found no vegetarian meals within the student's $4 budget and created 
 
 These tests demonstrate the behavior of the prototype on four recorded executions. They do not establish reliability across all possible requests.
 
+**Figure 5. Colab Test Results Summary**
+
+![Test results summary](screenshots/test_results_summary.png)
+
+The summary shows the outcomes of all four recorded tests, including the original allergy test, the revised retest, and the no-matching-meals scenario.
+
 ## Oversight and Tradeoff
 
 The system includes a simulated human-review queue for requests that cannot be processed reliably.
@@ -173,6 +179,12 @@ The system includes a simulated human-review queue for requests that cannot be p
 - Processing or draft-validation errors.
 
 Flagged requests receive `PENDING_REVIEW` status instead of an approved recommendation. The queue records the fictional request, extracted preferences, and reason for review.
+
+**Figure 6. Final Recommendation Records and Human-Review Queue**
+
+![Human-review queue](human_review_queue.png)
+
+The final records show one approved recommendation (R001) and three human-review entries (R002–R004), demonstrating how the system separates validated recommendations from requests requiring additional review.
 
 **Human Oversight:** The prototype does not automatically send recommendations or make food-safety decisions. A real deployment would require authorized staff to review uncertain requests and verify relevant information.
 
