@@ -82,6 +82,12 @@ For the request "I have $10 for lunch and I'm vegetarian," the system returned:
 
 All meals, locations, and prices are fictional. Prices exclude taxes and fees.
 
+**Figure 1. Successful Meal Recommendation (R001)**
+
+![Successful meal recommendation](normal_workflow.png)
+
+The prototype identified a $10 budget and vegetarian preference, recommended three matching meals, and returned `DRAFT_APPROVED` after validation.
+
 ## Edge Case Test
 
 We asked Gemini to suggest potential edge cases involving dietary safety, unclear budgets, operating hours, and conflicting requirements. We selected an allergy-related scenario to evaluate the system's human-review safeguards.
@@ -100,6 +106,12 @@ The original workflow assigned `PENDING_REVIEW` status with the reason:
 
 The system correctly blocked an unsupported recommendation, but the review reason did not identify the allergy-related risk.
 
+**Figure 2. Original Allergy Test (R002)**
+
+![Original allergy test](screenshots/original_allergy_test.png)
+
+The original workflow correctly flagged the peanut allergy request as `PENDING_REVIEW`, but provided a generic clarification reason rather than identifying the allergy concern.
+
 **Design Revision**
 
 We separated the allergy and intolerance checks from the general clarification rule in Python.
@@ -112,6 +124,12 @@ The revised workflow again assigned `PENDING_REVIEW` status, now with the reason
 
 **Finding:** Both versions prevented an unsupported recommendation. The revision improved the specificity of the review message rather than the accuracy of allergy detection.
 
+**Figure 3. Revised Allergy Safeguard (R003)**
+
+![Revised allergy test](screenshots/revised_allergy_test.png)
+
+After separating the allergy safeguard from the general clarification rule, the system continued to flag the request for review and provided a specific explanation that allergen safety could not be verified.
+
 ### Additional Edge Case: No Affordable Matches
 
 **Student Input:** "I only have $4 for lunch and need something vegetarian."
@@ -123,6 +141,12 @@ Gemini extracted a $4 budget and vegetarian preference. Python found no matching
 **Result:** The request received `PENDING_REVIEW` status with the reason "No meals match the student's requirements."
 
 The system did not invent an affordable meal.
+
+**Figure 4. No Affordable Meal Matches (R004)**
+
+![No affordable matches](no_affordable_matches.png)
+
+The system found no vegetarian meals within the student's $4 budget and created a `PENDING_REVIEW` record instead of generating an unsupported recommendation.
 
 ### Table 1. Test Results Summary
 
