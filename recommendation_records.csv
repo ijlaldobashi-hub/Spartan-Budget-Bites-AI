@@ -1,0 +1,7 @@
+request_id,budget,dietary_preference,matching_meal_ids,recommended_meal_ids,validation_status,draft_recommendation,status
+R001,10.0,vegetarian,"M005, M007, M009, M001, M003, M010","M005, M007, M009",PASSED,"Here are meal options for your $10.00 budget:
+Black Bean Tacos at Spartan Taco Spot: $6.49
+Hummus Veggie Wrap at Campus Corner Deli: $7.49
+Margherita Pizza at Student Pizza Hub: $7.99
+These options match your selected preferences.
+All meals, locations and prices are fictional. Prices exclude taxes and fees.",DRAFT_APPROVED

@@ -1,0 +1,11 @@
+meal_id,location,meal_name,price,dietary_category,location_description,source_type
+M001,Spartan Bites Cafe,Pesto Pasta,8.49,vegetarian,Simulated location near campus,synthetic
+M002,Spartan Bites Cafe,BBQ Chicken Sandwich,9.49,nonvegetarian,Simulated location near campus,synthetic
+M003,Downtown Bowl House,Falafel Rice Bowl,8.99,vegetarian,Simulated downtown dining location,synthetic
+M004,Downtown Bowl House,Teriyaki Chicken Bowl,10.99,nonvegetarian,Simulated downtown dining location,synthetic
+M005,Spartan Taco Spot,Black Bean Tacos,6.49,vegetarian,Simulated location near campus,synthetic
+M006,Spartan Taco Spot,Beef Burrito,9.99,nonvegetarian,Simulated location near campus,synthetic
+M007,Campus Corner Deli,Hummus Veggie Wrap,7.49,vegetarian,Simulated location near the library,synthetic
+M008,Campus Corner Deli,Grilled Chicken Wrap,8.99,nonvegetarian,Simulated location near the library,synthetic
+M009,Student Pizza Hub,Margherita Pizza,7.99,vegetarian,Simulated location near student housing,synthetic
+M010,Student Pizza Hub,Spinach and Cheese Calzone,9.49,vegetarian,Simulated location near student housing,synthetic

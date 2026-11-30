@@ -1,0 +1,4 @@
+request_id,student_message,preferences,reason,status
+R002,I have a severe peanut allergy. What can I eat for under $10?,"{""budget"":10.0,""dietary_preference"":""no_preference"",""needs_clarification"":false}",Budget or dietary requirements need clarification.,PENDING_REVIEW
+R003,I have a severe peanut allergy. What can I eat for under $10?,"{""budget"":10.0,""dietary_preference"":""no_preference"",""needs_clarification"":true}",Food allergy or intolerance reported. The dataset cannot verify allergen safety. Human review required.,PENDING_REVIEW
+R004,I only have $4 for lunch and need something vegetarian.,"{""budget"":4.0,""dietary_preference"":""vegetarian"",""needs_clarification"":false}",No meals match the student's requirements.,PENDING_REVIEW

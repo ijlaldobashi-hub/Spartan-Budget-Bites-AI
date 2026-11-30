@@ -1,0 +1,5 @@
+Test ID,Scenario,Actual Result,Outcome
+R001,Normal $10 vegetarian request,3 meals recommended,Pass
+R002,Original peanut allergy test,Human review - generic reason,Pass
+R003,Revised peanut allergy retest,Human review - allergy-specific reason,Pass
+R004,$4 vegetarian request,No matching meals - human review,Pass
