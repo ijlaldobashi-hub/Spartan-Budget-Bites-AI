@@ -4,13 +4,15 @@
 **BUS4-110A — AI for Social Good | Fall 2026**  
 **UN Sustainable Development Goal 2: Zero Hunger**
 
+**Working Prototype:** [Google Colab Notebook](Spartan_Budget_Bites_AI%20%281%29.ipynb)
+
 ## Problem
 
 San José State University (SJSU) students with limited food budgets may have difficulty identifying affordable meals that also fit their dietary preferences. Manually comparing menus and prices across dining locations can be time-consuming, particularly when students have multiple requirements.
 
-Our fictional student persona is an SJSU student with a $10 lunch budget who follows a vegetarian diet. The student wants to identify suitable meal options without manually comparing every menu item.
+**Fictional Student Persona:** Alex is an SJSU student balancing classes and part-time work with a limited food budget. Alex has $10 available for lunch and follows a vegetarian diet. Instead of comparing several menus manually, Alex wants help identifying suitable meal options.
 
-A basic menu table could filter meals by price and dietary category. Our proposed AI system adds the ability to interpret natural-language requests and explain matching options in a student-friendly format.
+A basic menu table could filter meals by price and dietary category. However, this requires students to identify and enter their requirements into predefined fields. Our proposed AI system allows students to describe their needs conversationally and receive an organized explanation of matching options.
 
 **Project Scope:** This classroom prototype uses 10 fictional meals and dining locations in a simulated SJSU campus setting. Prices exclude taxes and fees. The dataset does not represent actual restaurant availability or current prices.
 
@@ -18,7 +20,7 @@ A basic menu table could filter meals by price and dietary category. Our propose
 
 Spartan Budget Bites AI combines two Gemini API capabilities from the course labs.
 
-**1. Structured Data Extraction (Lab 2)**
+### 1. Structured Data Extraction (Lab 2)
 
 Gemini interprets student requests and returns structured information using a Pydantic schema.
 
@@ -34,13 +36,15 @@ For example, the request "I have $10 for lunch and I'm vegetarian" produced:
 
 This allows the system to process conversational requests without requiring students to enter information into predefined fields.
 
-**2. Text Generation (Lab 1)**
+### 2. Text Generation (Lab 1)
 
 Gemini participates in generating a draft meal recommendation using meal records approved by Python. The current prototype uses a tightly constrained draft-generation prompt to preserve meal names, prices, and disclaimers.
 
 Python performs the actual budget and dietary filtering rather than relying on Gemini to determine whether a meal satisfies the student's requirements.
 
-This separation reduces the risk of unsupported recommendations while demonstrating how AI-generated information can connect to a local processing workflow.
+**Why AI?** Gemini's main contribution is interpreting conversational requests, while Python enforces budget and dietary constraints. This division combines flexible language understanding with consistent rule-based filtering. The prototype also uses Gemini to select meal IDs from validated matches and process the final draft, although its wording is deliberately restricted to approved content.
+
+This approach reduces the risk of unsupported recommendations while demonstrating how AI capabilities can connect to local processing and validation.
 
 ## Workflow
 
@@ -120,7 +124,7 @@ Gemini extracted a $4 budget and vegetarian preference. Python found no matching
 
 The system did not invent an affordable meal.
 
-### Test Results Summary
+### Table 1. Test Results Summary
 
 | Request | Scenario | Observed Outcome |
 |---|---|---|
