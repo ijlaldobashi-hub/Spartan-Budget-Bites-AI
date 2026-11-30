@@ -1,4 +1,6 @@
+
 # Spartan Budget Bites AI
+
 **An AI-Powered Affordable Meal Finder for SJSU Students**
 
 **BUS4-110A — AI for Social Good | Fall 2026**  
@@ -84,7 +86,7 @@ All meals, locations, and prices are fictional. Prices exclude taxes and fees.
 
 **Figure 1. Successful Meal Recommendation (R001)**
 
-![Successful meal recommendation](normal_workflow.png)
+![Successful meal recommendation](screenshots/normal_workflow.png)
 
 The prototype identified a $10 budget and vegetarian preference, recommended three matching meals, and returned `DRAFT_APPROVED` after validation.
 
@@ -144,7 +146,7 @@ The system did not invent an affordable meal.
 
 **Figure 4. No Affordable Meal Matches (R004)**
 
-![No affordable matches](no_affordable_matches.png)
+![No affordable matches](screenshots/no_affordable_matches.png)
 
 The system found no vegetarian meals within the student's $4 budget and created a `PENDING_REVIEW` record instead of generating an unsupported recommendation.
 
@@ -182,7 +184,7 @@ Flagged requests receive `PENDING_REVIEW` status instead of an approved recommen
 
 **Figure 6. Final Recommendation Records and Human-Review Queue**
 
-![Human-review queue](human_review_queue.png)
+![Human-review queue](screenshots/human_review_queue.png)
 
 The final records show one approved recommendation (R001) and three human-review entries (R002–R004), demonstrating how the system separates validated recommendations from requests requiring additional review.
 
